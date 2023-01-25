@@ -48,7 +48,7 @@ Es el campo profesional al que te quieres dedicar. Por ejemplo:
 - Finanzas
 - Operaciones
 
-### [Geografía](#geografía)
+### <a name="geografia">Geografía</a>
 
 Hacia dónde orientas tu búsqueda laboral, cada lugar requiere de una búsqueda personalizada.
 
@@ -149,4 +149,4 @@ LinkedIn permite hacer validaciones de esas habilidades, de esta manera podrás 
 
 ### Define el idioma de tu perfil
 
-LinkedIn permite crear perfiles con diferentes idiomas. La recomendación es que uses esa herramienta para que crees un perfil en tu idioma nativo y otro(s) según <a name="geografía">**el lugar**</a> de la búsqueda laboral.
+LinkedIn permite crear perfiles con diferentes idiomas. La recomendación es que uses esa herramienta para que crees un perfil en tu idioma nativo y otro(s) según [**el lugar**](#geografia) de la búsqueda laboral.
