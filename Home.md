@@ -163,7 +163,7 @@ Tu marca personal es tu reputación en acción, entonces debes trabajarla de for
 
 Piensa en tu posicionamiento, ¿cómo quieres que te vean?, como especialista o generalista, líder, como experto(a) sobre un tema en concreto. Ten en mente que organizaciones quieres atraer ya que estos elementos van condicionar tu marca personal.
 
-### <a name="foto-perfil">Foto de perfil</a>
+### Foto de perfil {#foto-perfil}
 
 LinkedIn dice que añadir una foto de perfil incrementa las conexiones en 9.
 
