@@ -83,7 +83,7 @@ Define si prefieres...
 
 ---
 
-## [Identifica tus palabras clave (Keyword)](#keyword)
+## <a name="keyword">Identifica tus palabras clave (Keyword)</a>
 
 Las palabras clave hacen referencia a la habilidades o competencias necesarias para ocupar un rol dentro de una empresa-. Dominarlas significa ser visible en las campañas de reclutamiento.
 
@@ -142,7 +142,7 @@ Selecciona, con base al trabajo que aspiras, las licencias y/o certificaciones p
 
 ### Sección de aptitudes
 
-La sección de aptitudes es transversal, es decir, aplica para todos los perfiles. Una recomendación es que puedes escribir las aptitudes tanto en tu idioma nativo como para los demás idiomas, según tu búsqueda laboral. Recuerda agregar todas tus <a name="keyword">**palabras clave**.</a>
+La sección de aptitudes es transversal, es decir, aplica para todos los perfiles. Una recomendación es que puedes escribir las aptitudes tanto en tu idioma nativo como para los demás idiomas, según tu búsqueda laboral. Recuerda agregar todas tus [**palabras clave**](#keyword).
 
 Aquí puedes seleccionar tres habilidades principales. Es importante que selecciones habilidades específicas que demuestren tu expertise.  
 LinkedIn permite hacer validaciones de esas habilidades, de esta manera podrás demostrar que realmente cuentas con esa habilidad.
@@ -150,3 +150,60 @@ LinkedIn permite hacer validaciones de esas habilidades, de esta manera podrás 
 ### Define el idioma de tu perfil
 
 LinkedIn permite crear perfiles con diferentes idiomas. La recomendación es que uses esa herramienta para que crees un perfil en tu idioma nativo y otro(s) según [**el lugar**](#geografia) de la búsqueda laboral.
+
+---
+
+## Crea una marca personal alineada con tu objetivo
+
+Tu marca personal es tu reputación en acción, entonces debes trabajarla de forma consiente y para ello LinkedIn te brinda unas secciones donde podrás implementarla.
+
+> "*Tu marca personal es lo que dice la gente de ti cuando no estás en la sala*"
+>
+> **Jeff Bezos**
+
+Piensa en tu posicionamiento, ¿cómo quieres que te vean?, como especialista o generalista, líder, como experto(a) sobre un tema en concreto. Ten en mente que organizaciones quieres atraer ya que estos elementos van condicionar tu marca personal.
+
+### <a name="foto-perfil">Foto de perfil</a>
+
+LinkedIn dice que añadir una foto de perfil incrementa las conexiones en 9.
+
+Evita usar tu foto de pasaporte o tu documento nacional de identidad. Piensa en el tipo de empresa al que quieres atraer ya que esto se relaciona con la foto que elijas.
+
+Algunas recomendaciones pueden ser es que uses una foto donde mires directo a la cámara, una pequeña sonrisa, fondo neutro (xon esto centras la atención en su rostro y no en lo que pasa alrededor), vestimenta tradicional / formal.
+
+![Fotos de perfil corporativa](images/foto-corporativa.png)
+
+Si tu objetivo es atraer a Startups o empresas más innovadoras / transgresoras.  
+Vestimenta un poco más informal pero profesional, mirada hacia la cámara, una sonrisa y fondo neutro.
+
+![Fotos de perfil para Startups](images/foto-startup.png)
+
+#### Cosas que debes evitar
+
+![Errores en fotos de perfil](images/errores.png)
+
+- Usar accesorios que no sean profesionales (como lentes de sol)
+- Usar fotos que den una imagen poco profesional de ti (por ejemplo, usar una foto donde estés en la playa)
+- Idealmente no te tomes una selfie
+- El fondo llame más la atención que tú
+- Tener una mala iluminación
+- Mirar hacia otro lado puede denotar que eres un poco tímido(a), que tienes inseguridad de mirar directamente a quien esté visitando tu perfil.
+- Usar un lenguaje corporal defensivo (como cruzar los brazos)
+
+### Foto de fondo
+
+Elige algo que tenga que ver con tu objetivo profesional o tus intereses de carrera. Lo ideal es que con tu [foto de perfil](#foto-perfil) y tu foto de fondo puedas transmitir cuál es tu interés sin necesidad de que lean sobre ti.
+
+### Titular
+
+Es esa línea que aparece debajo del nombre en tu perfil de LinkedIn. Aquí hay que usar un cargo más [conceptos clave](#keyword).
+
+| Cargo | Concepto clave |
+| --- | --- |
+| Generador de contenido digital | Apasionado por la educación y la arquitectura. |
+| Desarrollador Full-Stack | PHP, Node.js, Angular |
+| Ingeniero de software en el ecosistema de la criptomoneda |
+
+### Acerca de
+
+### Contenido original
