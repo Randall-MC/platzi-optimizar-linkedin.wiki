@@ -175,16 +175,16 @@ Evita usar tu foto de pasaporte o tu documento nacional de identidad. Piensa en 
 
 Algunas recomendaciones pueden ser es que uses una foto donde mires directo a la cámara, una pequeña sonrisa, fondo neutro (xon esto centras la atención en su rostro y no en lo que pasa alrededor), vestimenta tradicional / formal.
 
-![Fotos de perfil corporativa](images/foto-corporativa.png)
+![Fotos de perfil corporativa](https://github.com/Randall-MC/platzi-optimizar-linkedin/blob/main/images/foto-corporativa.png)
 
 Si tu objetivo es atraer a Startups o empresas más innovadoras / transgresoras.  
 Vestimenta un poco más informal pero profesional, mirada hacia la cámara, una sonrisa y fondo neutro.
 
-![Fotos de perfil para Startups](images/foto-startup.png)
+![Fotos de perfil para Startups](https://github.com/Randall-MC/platzi-optimizar-linkedin/blob/main/images/foto-startup.png)
 
 #### Cosas que debes evitar
 
-![Errores en fotos de perfil](images/errores.png)
+![Errores en fotos de perfil](https://github.com/Randall-MC/platzi-optimizar-linkedin/blob/main/images/errores.png)
 
 - Usar accesorios que no sean profesionales (como lentes de sol)
 - Usar fotos que den una imagen poco profesional de ti (por ejemplo, usar una foto donde estés en la playa)
@@ -262,7 +262,7 @@ La manera más efectiva de destacar es haciendo contacto directo con las empresa
 
 ### Mercado laboral oculto
 
-![Mercado laboral oculto](images/empleo-oculto.png)
+![Mercado laboral oculto](https://github.com/Randall-MC/platzi-optimizar-linkedin/blob/main/images/empleo-oculto.png)
 
 En la dinámica del reclutamiento existe el mercado laboral oculto. Este hace referencia a esas oportunidades que no están publicadas en internet y conforman el 75% de las oportunidades que hay en el mercado.  
 Estás oportunidades se activan haciendo contacto directo con las personas a cargo de llenar esas bacantes.
