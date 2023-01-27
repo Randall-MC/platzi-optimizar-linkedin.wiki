@@ -38,7 +38,7 @@ Lo más importante es que seas consistente, tu reputación se construye día a d
 
 El objetivo profesional es la combinación de varios elementos que describen nuestra dirección y preferencias a la hora de buscar empleo.
 
-### Área laboral
+### <a name="campo-laboral">Área laboral</a>
 
 Es el campo profesional al que te quieres dedicar. Por ejemplo:
 
@@ -52,7 +52,7 @@ Es el campo profesional al que te quieres dedicar. Por ejemplo:
 
 Hacia dónde orientas tu búsqueda laboral, cada lugar requiere de una búsqueda personalizada.
 
-### Industria
+### <a name="sector">Industria</a>
 
 La industria o sector al que se dedica la empresa. Algunos ejemplos son:
 
@@ -63,7 +63,7 @@ La industria o sector al que se dedica la empresa. Algunos ejemplos son:
 - Moda
 - Salud
 
-### Tipo de organización
+### <a name="tipo-empresa">Tipo de organización</a>
 
 Existen diferentes tipos de organizaciones, las cuales debemos tener en cuenta ya que todas tienen diferentes estructuras, cultura y organización. Por ejemplo:
 
@@ -80,6 +80,8 @@ Define si prefieres...
 - Jornada completa / parcial
 - Remoto
 - En oficina
+
+> Reto: Elabora tu objetivo profesional
 
 ---
 
@@ -100,6 +102,8 @@ En la búsqueda de palabras clave para nuestro perfil nos encontraremos con habi
 
 4. **Usa el Lenguaje corporativo**  
 Es la manera usual de comunicación de la startup o empresa que tienes como objetivo. Investigar y leer a la empresa te ayudará a conocer su lenguaje y demostrará que ya la conoces.
+
+> Reto: Identifica tus palabras clave
 
 ---
 
@@ -204,6 +208,150 @@ Es esa línea que aparece debajo del nombre en tu perfil de LinkedIn. Aquí hay 
 | Desarrollador Full-Stack | PHP, Node.js, Angular |
 | Ingeniero de software en el ecosistema de la criptomoneda |
 
-### Acerca de
+> Reto: ELige una foto de perfil y portada
 
-### Contenido original
+---
+
+## Elabora tu Elevator Pitch
+
+El *Elevator Pitch* es un discurso con el cual podemos vendernos como persona a la empresa para la que queremos trabajar o vender nuestro perfil profesional, teniendo en cuenta que no debe durar mas que una conversación que se da en un elevador de un piso a otro, que no contenga mas 3 párrafos de mas de 4 líneas y que debes expresarte en primera persona.
+
+### Estructura del Elevator Pitch
+
+- **¿Quién soy y a quién ayudo?**  
+Aquí debemos especificar claramente, a qué nos dedicamos, cómo lo hacemos y la experiencia que tenemos.
+- **¿Qué me apasiona?**  
+Nuestro propósito, la razón por la que nos levantamos con energía todas las mañanas.
+- **¿Qué hace único a mi perfil?**  
+A quién le puede interesar nuestros servicios. Puedes combinar tu experiencia profesional con tus conocimientos.
+
+> Reto: Crea tu Elevator Pitch
+
+---
+
+## Alimenta tu página de inicio con contenido relevante
+
+Contratar es una inversión, los reclutadores quieren asegurarse de que toman una decisión con el menor margen de error a la hora de contratar a una persona.  
+No quieren invertir en contratar a alguien que después se va ir al cabo de 2 meses.
+
+Los empleadores quieren candidatos informados. Sigue a las empresas o personas que son relevantes para tu búsqueda.
+
+Identifica los **#** significativos que te ayuden a tener la información que necesitas para estar conectado con el sector y las empresas que te interesan.
+
+---
+
+## Implementa una búsqueda laboral equilibrada
+
+Lo primero que debes hacer es decidir cuáles van a ser tus canales.
+
+- LinkedIn
+- Portales de empleo
+- Contactos
+
+Haz las investigaciones pertinentes según tus elecciones de [ubicación](#geografia), [sector](#sector), [campo laboral](#campo-laboral) y [tipo de empresa](#tipo-empresa) para elegir el mejor canal.
+
+Interactúa con tu sector, asiste a eventos que estén relacionados con tu búsqueda laboral, ya sea presencial o en línea.
+
+Lee artículos de la industria, organizaciones y/o influencers que sean relevantes para que aprendas el lenguaje que usan, de lo que hablan y tendencias.
+
+---
+
+## Conecta con los empleadores de tus sueños
+
+La manera más efectiva de destacar es haciendo contacto directo con las empresas que te interesan.
+
+### Mercado laboral oculto
+
+![Mercado laboral oculto](images/empleo-oculto.png)
+
+En la dinámica del reclutamiento existe el mercado laboral oculto. Este hace referencia a esas oportunidades que no están publicadas en internet y conforman el 75% de las oportunidades que hay en el mercado.  
+Estás oportunidades se activan haciendo contacto directo con las personas a cargo de llenar esas bacantes.
+
+*Los seres humanos somos seres sociales y preferimos estar rodeados de personas que conocemos* y las empresas hacen lo mismo, prefieren contratar personas que vienen por referencia de su equipo. Ese es el potencial del **networking**.
+
+### Organiza tu búsqueda laboral
+
+Haz una lista de las empresas para las que quieres trabajar.
+
+| | Empresa | Nombre de la persona | Perfil de LinkedIn | Cargo | Mensaje |
+| --- | --- | --- | --- | --- | --- |
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
+| 5 | | | | | |
+
+### Técnica de la cascada
+
+- **CEO**
+- **Manger del área objetivo**
+- **Recursos humanos**
+
+Esta técnica te ayudará a identificar a la mejor persona a quien escribirle que suelen ser las de mayor poder de decisión. Algunas recomendaciones pueden ser:
+
+- Si la empresa es pequeña, contacta directamente con el CEO o director general.
+- Si la empresa no es muy pequeña y apuntar hacia el CEO es muy ambicioso, entonces apunta hacia al manager del área.
+- Como último recurso contacta a Recursos Humanos.
+
+Durante tu búsqueda te encontrarás con **tres tipos de personas**:
+
+- **Antipáticos**:  
+Son esas personas que aunque escribas el mejor mensaje del mundo, no te van a contestar.
+- **Obligados**:  
+Este es el grupo más peligroso. Las personas solo te van a responder para sentirse bien, te pedirás mucha información (como tu curriculum) y al final no podrán ayudarte y solo lo hacen para quedar bien contigo.
+- **Potenciadores**:  
+Este es el grupo más importante y donde debes hacer foco. Estas personas querrán ayudarte de forma genuina y van a hacer todo lo que esté en sus manos para ayudarte a encontrar el trabajo que buscas.
+
+Aquí aplica la regla del 20 - 80, lo que significa que el 20% de las personas, que serán potenciadores, te van a brindar el 80% de ayuda en tu proceso de búsqueda laboral.
+
+---
+
+## Escribe mensajes efectivos para conectar
+
+La **regla de oro** para escribir mensajes efectivos es ***Calidad mata cantidad***.  
+Es mejor que escribas cinco mensajes bien escritos antes que escribir 20 mensajes que son un *copia y pega* del mensaje anterior.
+
+En LinkedIn existen dos vias para conectar **Inmail y mensaje para conectar**
+
+**Inmail**: No tiene límite de caracteres, te permite agregar un *Subject* (asunto/tema). Una limitante es que no puedes enviar un Inmail a cualquiera a menos que tengas LinkedIn premium aunque algunas personas con cuenta premium que permiten recibir Inmail. Por ejemplo.
+
+> Hola Freddy,
+>
+> Espero que estés bien,
+>
+> Te sigo hace tiempo en redes sociales, especialmente en YouTube. Tienes videos muy buenos sobre cómo encontrar tu primer trabajo, “Por qué es importante tener una marca personal”, entre otros temas relacionados. Están muy en línea con mi filosofía de trabajo.
+>
+> No sé si ya ofrecen eso, pero pensé que sería interesante crear un curso en Platzi para hacer despegar tu carrera profesional.
+>
+> Soy Head Hunter y Coach de carrera, tengo más de 7 años de experiencia acompañando a líderes jóvenes y emprendedores de todo el mundo. Especialmente, en Latam y Europa.
+>
+> Me encantaría poder contarte más.
+>
+> ¡Quedo atenta a tu feedback!
+
+**Mensaje para conectar**: Conectar + añadir una nota, tienes un límite de 300 caracteres. Usa la técnica de **6-point email**.
+
+- Mensaje de no más de 75 palabras.
+- Céntrate en ¿qué tienen en común?
+- Tienes que pedir consejos, no un trabajo.
+- Haz una petición en forma de pregunta para que de esa forma la persona se vea obligada a conectar y sea más fácil establecer una conexión.
+- Sé sintético(a).
+- El 50% del mensaje debe ser sobre el contacto (la otra persona) y no sobre ti. En estos mensajes de contacto el foco está en la otra persona y no en ti.
+
+Ejemplos
+
+> "Hola BBB, veo que tenemos algunos contactos en común y la misma pasión por el desarrollo de talento. Estoy trabajando en XX y uno de los clientes con los que trabajo es YYY. Me encantaría saber más sobre tu experiencia en YYY. ¿Tendrías tiempo para un café virtual?"
+>
+> "Hola CCC, veo que tenemos en común la pasión por el desarrollo de productos sostenibles. Me encanta hacia dónde se dirige YYY con su nueva propuesta eléctrica y me gustaría ser parte de esta nueva era. Quisiera saber más sobre tu visión sobre la industria y los nuevos proyectos de desarrollo en tu equipo. ¿Tienes tiempo para un café virtual la próxima semana?"
+>
+>“Hola Jeff, soy Brooke, también alumni de MBA (21’) de DUKE. ¿Podríamos hablar unos minutos sobre tu experiencia en product management en Red Hat? Estoy intentando saber más sobre el área de gestión de producto en el ecosistema tech en Carolina del Norte y apreciaría mucho tus insights. Saludos, Brooke”
+
+---
+
+## Aporta valor en todas tus interacciones
+
+Comparte artículos o eventos de interés con las personas que forman parte de tu red para que de esta forma te tengan en mente.
+
+Informa sobre alguna experiencia o certificación que eleva tu perfil.
+
+Comenta en las publicaciones de LinkedIn de los contactos que tienes en mira.
