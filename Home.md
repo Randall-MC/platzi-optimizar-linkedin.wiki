@@ -223,9 +223,23 @@ Aquí debemos especificar claramente, a qué nos dedicamos, cómo lo hacemos y l
 - **¿Qué me apasiona?**  
 Nuestro propósito, la razón por la que nos levantamos con energía todas las mañanas.
 - **¿Qué hace único a mi perfil?**  
-A quién le puede interesar nuestros servicios. Puedes combinar tu experiencia profesional con tus conocimientos.
+A quién le puede interesar nuestros servicios. Puedes combinar tu experiencia profesional con tus conocimientos. En esta última parte podemos mencionar especialidades en las que hemos trabajado o habilidades poco comunes pero valiosas en nuestro mercado (palabras clave).
 
 > Reto: Crea tu Elevator Pitch
+
+### Ejemplos de Elevator Pitch
+
+> Soy ingeniero de desarrollo de producto, actualmente trabajando en impresión 3D para clientes de la industria automotriz. Transformo piezas convencionales en diseños compatibles con la impresión 3D.
+>
+> Me apasiona convertir ideas en productos funcionales.
+>
+> Con el uso de herramientas como design thinking, mi experiencia en operaciones y mi background académico en ingeniería mecánica, ayudo a mis clientes a desarrollar sus productos. Los hago compatibles para la tecnología de impresión 3D, dando como resultado productos más ligeros con diseño biónico.
+
+> Profesional con más de 6 años de experiencia en Comercial Excellence y Sales Force Effetiveness para la industria farmacéutica nacional e internacional.
+>
+> Me apasiona que mi trabajo tenga un impacto en la calidad de vida de las personas y poder contribuir a la innovación médica.
+>
+> Durante mi carrera, he tenido la oportunidad de trabajar con medicamentos de prescripción, OTC y dispositivos médicos, para diferentes patologías, obteniendo una visión amplia del sector.
 
 ---
 
